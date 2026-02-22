@@ -1,0 +1,10 @@
+1:"$Sreact.fragment"
+2:I[13699,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/4a9041ca22f1fd1d.js","/_next/static/chunks/f8c07724858b4d92.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"DashboardLayout"]
+3:I[9469,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/4a9041ca22f1fd1d.js","/_next/static/chunks/f8c07724858b4d92.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"AnalyticsOverview"]
+4:I[53790,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/4a9041ca22f1fd1d.js","/_next/static/chunks/f8c07724858b4d92.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"SalesChart"]
+5:I[92367,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/4a9041ca22f1fd1d.js","/_next/static/chunks/f8c07724858b4d92.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"SourceAnalysis"]
+6:I[30873,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/4a9041ca22f1fd1d.js","/_next/static/chunks/f8c07724858b4d92.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"ConversionFunnel"]
+7:I[40448,["/_next/static/chunks/0a1e11297c5a8ef8.js","/_next/static/chunks/a371248262df2a1d.js"],"OutletBoundary"]
+8:"$Sreact.suspense"
+0:{"buildId":"aMFbshRW3VFMQzpympiUf","rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":["$","div",null,{"className":"space-y-6","children":[["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-bold text-gray-900","children":"数据分析"}],["$","p",null,{"className":"text-gray-600 mt-1","children":"深入分析业务数据，优化销售策略"}]]}],["$","$L3",null,{}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-2 gap-6","children":[["$","$L4",null,{}],["$","$L5",null,{}]]}],["$","$L6",null,{}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/4a9041ca22f1fd1d.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/f8c07724858b4d92.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/9ac8ffd0b8e16e61.js","async":true}]],["$","$L7",null,{"children":["$","$8",null,{"name":"Next.MetadataOutlet","children":"$@9"}]}]]}],"loading":null,"isPartial":false}
+9:null

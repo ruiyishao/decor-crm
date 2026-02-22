@@ -1,0 +1,9 @@
+1:"$Sreact.fragment"
+2:I[13699,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/909686c7fb1b9c11.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"DashboardLayout"]
+3:I[1334,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/909686c7fb1b9c11.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"AIChat"]
+4:I[94336,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/909686c7fb1b9c11.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"AIInsights"]
+5:I[66711,["/_next/static/chunks/86318c13d4718ea5.js","/_next/static/chunks/909686c7fb1b9c11.js","/_next/static/chunks/9ac8ffd0b8e16e61.js"],"AICustomerAnalysis"]
+6:I[40448,["/_next/static/chunks/0a1e11297c5a8ef8.js","/_next/static/chunks/a371248262df2a1d.js"],"OutletBoundary"]
+7:"$Sreact.suspense"
+0:{"buildId":"aMFbshRW3VFMQzpympiUf","rsc":["$","$1","c",{"children":[["$","$L2",null,{"children":["$","div",null,{"className":"space-y-6","children":[["$","div",null,{"children":[["$","h1",null,{"className":"text-2xl font-bold text-gray-900","children":"AI助手"}],["$","p",null,{"className":"text-gray-600 mt-1","children":"智能客户分析、自动摘要和决策建议"}]]}],["$","div",null,{"className":"grid grid-cols-1 lg:grid-cols-3 gap-6","children":[["$","div",null,{"className":"lg:col-span-2","children":["$","$L3",null,{}]}],["$","div",null,{"className":"space-y-6","children":[["$","$L4",null,{}],["$","$L5",null,{}]]}]]}]]}]}],[["$","script","script-0",{"src":"/_next/static/chunks/909686c7fb1b9c11.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/9ac8ffd0b8e16e61.js","async":true}]],["$","$L6",null,{"children":["$","$7",null,{"name":"Next.MetadataOutlet","children":"$@8"}]}]]}],"loading":null,"isPartial":false}
+8:null
